@@ -78,12 +78,14 @@ To ensure every notebook runs on Google Colab without paid API keys or gated app
 | `meta-llama/Llama-Prompt-Guard-2-86M` | Ch 10 | `protectai/deberta-v3-base-prompt-injection-v2` |
 | Weights & Biases (`wandb`) | Ch 5, 8, 10 | `report_to="none"` + local pandas comparison tables |
 | Legacy `trlX` | Ch 5 | Pure-PyTorch PPO RLHF loop with KL penalty |
+| `llm-guard` (archived, Python `<3.13`) | Ch 10 | `LocalGuardrailPipeline` (RoBERTa-Toxicity + DeBERTa prompt injection + local scanners) |
+| Legacy script datasets (`takala/financial_phrasebank`, `super_glue`) | Ch 5, 7, 8 | Parquet-native `mteb/financial_phrasebank`, `FinanceMTEB/financial_phrasebank`, `aps/super_glue` |
 
 ---
 
 ## How to Run
 
-1. **Google Colab:** Click any **Open In Colab** badge above, select **Runtime → Change runtime type → T4 GPU**, and run cells top to bottom. Each notebook automatically installs only the dependencies it needs.
+1. **Google Colab:** Click any **Open In Colab** badge above, select **Runtime → Change runtime type → T4 GPU** (or **L4 GPU** for faster runs on Chapters 5–8), and run cells top to bottom. Each notebook automatically installs only the dependencies it needs.
 2. **Local Setup:**
    ```bash
    pip install -r requirements.txt
